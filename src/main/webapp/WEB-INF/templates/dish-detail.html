@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/main-layout}">
+<body>
+<div layout:fragment="content">
+    <h2>Chi tiết: Phở Bò Đặc Biệt</h2>
+    <p><b>Thành phần:</b> Bánh phở tươi, nạm, gầu, bò viên, nước dùng hầm xương 24h.</p>
+    <p><b>Giá gốc:</b> 65,000 VNĐ</p>
+    <p><b>Giá ưu đãi:</b> 48,000 VNĐ</p>
+    <hr>
+    <a th:href="@{/bai4/list}">Quay lại danh sách</a>
+</div>
+</body>
+</html>

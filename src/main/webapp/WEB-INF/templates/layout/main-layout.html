@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhà Hàng Miku - Hệ Thống Quản Lý</title>
+    <style>
+        header { background: #333; color: white; padding: 20px; text-align: center; }
+        footer { background: #f4f4f4; padding: 10px; text-align: center; margin-top: 50px; }
+        .container { width: 80%; margin: auto; padding: 20px; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>🍱 NHÀ HÀNG MIKU - THỰC ĐƠN ƯU ĐÃI</h1>
+    <nav>
+        <a th:href="@{/bai4/list}" style="color: white;">Danh sách</a> |
+        <a th:href="@{/bai4/detail}" style="color: white;">Chi tiết mẫu</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div layout:fragment="content">
+        <p>Nội dung mặc định nếu trang con không có gì.</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Nhà Hàng Miku. Địa chỉ: Quận 1, TP. HCM.</p>
+    <p>Liên hệ: 0123-456-789</p>
+</footer>
+</body>
+</html>
